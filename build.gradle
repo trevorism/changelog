@@ -52,7 +52,7 @@ dependencies {
     implementation("io.micronaut.security:micronaut-security")
     runtimeOnly("org.yaml:snakeyaml")
 
-    implementation 'com.trevorism:micronaut-utility-beans:3.0.1'
+    implementation 'com.trevorism:micronaut-utility-beans:3.0.3'
     implementation 'com.trevorism:micronaut-ui-auth:2.0.1'
     implementation('com.trevorism:datastore-client:4.2.1')
 
